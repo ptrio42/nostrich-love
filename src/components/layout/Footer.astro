@@ -2,6 +2,7 @@
 import SocialShare from '../ui/SocialShare.astro';
 import { siteConfig } from '../../config/site';
 import { LogoText } from '../ui/LogoText';
+import SiteMark from '../ui/SiteMark.astro';
 import { locales, getLocaleConfig } from '../../config/locales';
 import { localizedLocales, localePath, guidesIndexPath, splitLocale } from '../../i18n/paths';
 // Locale passed explicitly to t(): Footer renders inside Layout's slot, but
@@ -108,9 +109,7 @@ const externalAria = (label: string) =>
           class="flex items-center gap-2 mb-4"
           aria-label={t('footer.homeAria', currentLocale).replace('{site}', siteConfig.name)}
         >
-          <div class="w-10 h-10 flex-shrink-0">
-            <img src="/brand/illustrated/logo-header.png" width={40} height={40} alt="" />
-          </div>
+          <SiteMark />
           <LogoText size="sm" />
         </a>
         <p class="text-body-sm text-gray-600 dark:text-gray-400 mb-6 max-w-measure-narrow">

@@ -58,6 +58,8 @@ that structure. Decoration cannot make a generic arrangement distinctive.
   plain cream field. `scripts/brand/preview-card.html` is the editable
   composition source. Avoid glossy shading, a dark enclosing circle, and
   screenshots of the homepage.
+- The header and footer share `src/components/ui/SiteMark.astro`. Its seasonal
+  Santa hat is drawn over the standard ostrich mark in SVG.
 - Keep the home hero's problem, concrete Nostr answer, and course introduction
   in one reading column. On wide screens, the cabinet sits beside the opening
   block. On narrow screens it follows the complete problem and answer, never

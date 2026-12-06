@@ -2,6 +2,7 @@
 import { DarkModeToggleSimple } from '../ui/DarkModeToggle';
 import { LanguageSwitcher } from '../LanguageSwitcher';
 import { LogoText } from '../ui/LogoText';
+import SiteMark from '../ui/SiteMark.astro';
 import { GuidesLink } from '../navigation/GuidesLink';
 import { siteConfig } from '../../config/site';
 import { localizedLocales, localePath, splitLocale } from '../../i18n/paths';
@@ -52,9 +53,7 @@ const homeAria = t('header.aria.home', currentLocale).replace('{site}', siteConf
     <div class="flex h-16 items-center justify-between">
       <!-- Logo -->
       <a href={localePath('/', currentLocale)} class="flex items-center gap-3" aria-label={homeAria}>
-        <div class="w-10 h-10 flex-shrink-0">
-          <img src="/brand/illustrated/logo-header.png" width={40} height={40} alt="" />
-        </div>
+        <SiteMark />
         <LogoText size="sm" className="hidden sm:block" />
       </a>
 
