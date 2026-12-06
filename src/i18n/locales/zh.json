@@ -1949,6 +1949,24 @@
     "missionIntro": "Nostrich.love 致力于让每位刚接触 Nostr 的人都能理解这个协议。使用去中心化社交网络不应要求技术背景。",
     "accessibility": "内容写给 Nostr 新手。必须使用的术语会先解释，再使用。"
   },
+  "resourcesPage": {
+    "learning": {
+      "title": "学习资源",
+      "description": "通过指南、简报和动手练习了解 Nostr。"
+    },
+    "nostrCompass": {
+      "title": "Nostr Compass",
+      "description": "关注 Nostr 协议变化、应用发布和中继开发的每周简报与播客。"
+    },
+    "nostrWorkshop": {
+      "title": "Nostr Workshop",
+      "description": "一款 Android 应用，引导你创建密钥，并练习发帖、关注和回应。"
+    },
+    "nostrverse": {
+      "title": "Nostrverse",
+      "description": "Sebastix 整理的 Nostr 阅读资源，涵盖内容发现、发布和基于该协议的开发。"
+    }
+  },
   "footer": {
     "languages": {
       "thisPage": "阅读本页的其他语言版本",

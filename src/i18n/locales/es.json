@@ -3344,6 +3344,24 @@
     "missionIntro": "Nostrich.love se creó para acercar el protocolo Nostr a cualquier persona que esté empezando. Las redes sociales descentralizadas no deberían exigir conocimientos técnicos para entrar.",
     "accessibility": "Escrito para quienes empiezan en Nostr. Cuando un término es necesario, lo explicamos antes de usarlo."
   },
+  "resourcesPage": {
+    "learning": {
+      "title": "Recursos de aprendizaje",
+      "description": "Guías, boletines y ejercicios prácticos para aprender Nostr."
+    },
+    "nostrCompass": {
+      "title": "Nostr Compass",
+      "description": "Boletín semanal y pódcast sobre cambios en el protocolo Nostr, nuevas versiones de aplicaciones y la evolución de los relés."
+    },
+    "nostrWorkshop": {
+      "title": "Nostr Workshop",
+      "description": "App para Android con la que puedes crear una clave y practicar cómo publicar, seguir cuentas y reaccionar a publicaciones."
+    },
+    "nostrverse": {
+      "title": "Nostrverse",
+      "description": "Selección de Sebastix con enlaces sobre cómo descubrir contenido, publicar y crear herramientas en Nostr."
+    }
+  },
   "footer": {
     "languages": {
       "thisPage": "Lee esta página en",

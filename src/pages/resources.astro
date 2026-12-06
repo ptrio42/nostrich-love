@@ -2,8 +2,10 @@
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
+import { getTranslations } from '../i18n';
 import { breadcrumbList } from '../lib/breadcrumbs';
 
+const { resourcesPage } = getTranslations('en');
 const title = 'Nostr Resources';
 const description = 'A curated collection of Nostr resources: clients, relays, documentation, communities and tools, each with a line on what it is for.';
 
@@ -22,7 +24,7 @@ const jsonLd = [
 
 const resourceCategories = [
   {
-    priority: 2,
+    priority: 3,
     title: 'Official Documentation',
     description: 'Core protocol documentation and specifications',
     resources: [
@@ -84,7 +86,28 @@ const resourceCategories = [
     ],
   },
   {
-    priority: 3,
+    priority: 1,
+    ...resourcesPage.learning,
+    resources: [
+      {
+        ...resourcesPage.nostrverse,
+        url: 'https://nostrver.se/a-complete-guide-to-the-nostr',
+        type: 'website',
+      },
+      {
+        ...resourcesPage.nostrCompass,
+        url: 'https://nostrcompass.org/en/',
+        type: 'website',
+      },
+      {
+        ...resourcesPage.nostrWorkshop,
+        url: 'https://zapstore.dev/apps/com.technoethica.nostrworkshop',
+        type: 'app',
+      },
+    ],
+  },
+  {
+    priority: 4,
     title: 'Developer Resources',
     description: 'Tools and libraries for building on Nostr',
     resources: [
@@ -109,7 +132,7 @@ const resourceCategories = [
     ],
   },
   {
-    priority: 1,
+    priority: 2,
     title: 'Communities',
     description: 'Places to connect with other Nostr users',
     resources: [

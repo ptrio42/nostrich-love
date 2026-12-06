@@ -33,6 +33,10 @@ export interface Translations {
     missionIntro: string;
     accessibility: string;
   };
+  resourcesPage: Record<
+    'learning' | 'nostrverse' | 'nostrCompass' | 'nostrWorkshop',
+    { title: string; description: string }
+  >;
   guides: {
     [guideId: string]: GuideTranslation;
   };

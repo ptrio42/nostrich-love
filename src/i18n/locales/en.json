@@ -3344,6 +3344,24 @@
     "missionIntro": "Nostrich.love was made to put the Nostr protocol within reach of anyone starting out. Decentralized social media should not ask for a technical background at the door.",
     "accessibility": "Written for people new to Nostr. Where a term is unavoidable, we explain it before we use it."
   },
+  "resourcesPage": {
+    "learning": {
+      "title": "Learning Resources",
+      "description": "Guides, newsletters and hands-on practice for learning Nostr."
+    },
+    "nostrCompass": {
+      "title": "Nostr Compass",
+      "description": "A weekly newsletter and podcast about changes to the Nostr protocol, app releases and relay development."
+    },
+    "nostrWorkshop": {
+      "title": "Nostr Workshop",
+      "description": "An Android app that walks you through creating a key and practicing how to post, follow accounts and react."
+    },
+    "nostrverse": {
+      "title": "Nostrverse",
+      "description": "Sebastix’s reading list on Nostr, with links about discovery, publishing and building on the protocol."
+    }
+  },
   "footer": {
     "languages": {
       "thisPage": "Read this page in",

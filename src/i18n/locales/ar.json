@@ -3433,6 +3433,24 @@
     "missionIntro": "أُنشئ Nostrich.love لجعل بروتوكول Nostr في متناول كل من يبدأ استخدامه. لا ينبغي أن تتطلب الشبكات الاجتماعية اللامركزية خلفية تقنية.",
     "accessibility": "كُتبت المواد لمن هم جدد على Nostr. نشرح كل مصطلح ضروري قبل استخدامه."
   },
+  "resourcesPage": {
+    "learning": {
+      "title": "موارد للتعلّم",
+      "description": "أدلة ونشرات وتمارين عملية لتعلّم Nostr."
+    },
+    "nostrCompass": {
+      "title": "Nostr Compass",
+      "description": "نشرة أسبوعية وبودكاست عن تغييرات بروتوكول Nostr وإصدارات التطبيقات وتطوّر المرحلات."
+    },
+    "nostrWorkshop": {
+      "title": "Nostr Workshop",
+      "description": "تطبيق أندرويد يساعدك على إنشاء مفتاح والتدرّب على النشر والمتابعة والتفاعل."
+    },
+    "nostrverse": {
+      "title": "Nostrverse",
+      "description": "مجموعة روابط جمعها Sebastix حول اكتشاف المحتوى والنشر وتطوير الأدوات على Nostr."
+    }
+  },
   "footer": {
     "languages": {
       "thisPage": "اقرأ هذه الصفحة بلغة",
